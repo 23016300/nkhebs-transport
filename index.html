@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nkheb's Transport</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f0f8ff; /* Very light sky blue background for page */
+      color: #0d47a1;
+      min-height: 100vh;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Main container with light blue background as requested */
+    .ad-container {
+      max-width: 620px;
+      width: 100%;
+      background: #d1e7ff; /* Light blue — consistent across entire ad */
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      padding: 28px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      color: #025c93;
+      letter-spacing: -0.5px;
+    }
+
+    /* Car gallery */
+    .photo-gallery {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin: 20px 0;
+    }
+
+    .car-frame {
+      width: 180px;
+      height: 180px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      border: 2px solid #ffffff;
+    }
+
+    .car-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Route section */
+    .route {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 16px;
+      border-radius: 14px;
+      margin: 20px 0;
+      font-weight: 600;
+      backdrop-filter: blur(2px);
+    }
+
+    .stops {
+      list-style: none;
+      padding-left: 10px;
+    }
+
+    .stops li {
+      padding: 8px 0;
+      display: flex;
+      align-items: center;
+      font-size: 16px;
+    }
+
+    .stops li::before {
+      content: "📍";
+      margin-right: 10px;
+      font-size: 18px;
+    }
+
+    /* Contact info */
+    .contacts {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 19px;
+    }
+
+    .contacts div {
+      margin: 12px 0;
+    }
+
+    .whatsapp {
+      color: #25d366;
+      font-weight: bold;
+    }
+
+    .call {
+      color: #1976d2;
+      font-weight: bold;
+    }
+
+    /* Price negotiable tag */
+    .price-note {
+      text-align: center;
+      margin: 20px 0;
+      font-weight: bold;
+      color: #d32f2f;
+      font-size: 18px;
+      background: rgba(255, 255, 255, 0.8);
+      padding: 10px;
+      border-radius: 10px;
+      border-left: 4px solid #ff6b6b;
+    }
+
+    .tagline {
+      text-align: center;
+      margin-top: 16px;
+      font-style: italic;
+      color: #546e7a;
+      font-size: 17px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="ad-container">
+    <h1>🚌 Nkheb's Transport</h1>
+
+    <div class="photo-gallery">
+      <div class="car-frame">
+        <img src="car1.jpeg" alt="Car 1" onerror="this.parentElement.innerHTML='📷 Car 1'" />
+      </div>
+      <div class="car-frame">
+        <img src="car2.jpeg" alt="Car 2" onerror="this.parentElement.innerHTML='📷 Car 2'" />
+      </div>
+    </div>
+
+    <div class="route">
+      <strong>Route:</strong>
+      <ul class="stops">
+        <li>Khubvi</li>
+        <li>Mukula</li>
+        <li>Ha-Makhuvha</li>
+        <li>Tshitereke</li>
+        <li>Vhufuli</li>
+        <li><strong>→ University of Venda (Univen)</strong></li>
+      </ul>
+    </div>
+
+    <!-- Price negotiable message -->
+    <div class="price-note">
+      💰 Price negotiable
+    </div>
+
+    <div class="contacts">
+      <div class="whatsapp">💬 WhatsApp: <a href="https://wa.me/27722435995">072 243 5995</a></div>
+      <div class="call">📞 Call: <a href="tel:+27714008033">071 400 8033</a></div>
+    </div>
+
+    <div class="tagline">
+      Reliable • On Time • Affordable
+    </div>
+  </div>
+</body>
+</html>
